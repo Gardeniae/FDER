@@ -151,10 +151,3 @@ We appreciate the following repositories for their valuable codebases and experi
 * Autoformer
 * Informer
 
-## Contact
-
-If you have any questions or suggestions, please feel free to contact:
-
-```text
-Your Name: your.email@example.com
-```
